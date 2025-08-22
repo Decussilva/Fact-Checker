@@ -1,0 +1,9 @@
+{
+  "name": "fact-checker",
+  "version": "0.1.0",
+  "files": [
+    "agent_bg.wasm",
+    "agent.js"
+  ],
+  "main": "agent.js"
+}
